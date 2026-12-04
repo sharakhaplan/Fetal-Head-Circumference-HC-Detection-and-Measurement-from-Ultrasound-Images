@@ -1,0 +1,2 @@
+# Fetal-Head-Circumference-HC-Detection-and-Measurement-from-Ultrasound-Images
+Bu proje, fetal ultrason görüntülerinden bebeğin baş çevresinin (Head Circumference – HC) otomatik olarak tespit edilmesi ve ölçülmesini amaçlamaktadır. Tıbbi görüntü işleme ve yapay zekâ tekniklerinden yararlanılarak fetal baş yapısının görüntüler üzerinde belirlenmesi ve baş çevresinin ölçülebilmesine yönelik yöntemler üzerinde çalışılmaktadır.
